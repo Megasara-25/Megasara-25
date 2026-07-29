@@ -1,5 +1,3 @@
-## Hi there 👋
-
 <div align="center">
 
 # Hola, soy Sara Valeria Patarroyo Alba
