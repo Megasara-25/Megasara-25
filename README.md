@@ -72,7 +72,6 @@ El proyecto fue desarrollado para construir una experiencia de compra clara y fu
 **Tecnologías utilizadas:**
 
 `HTML5` `CSS3` `JavaScript`
-Demostración
 
 Puedes probar la aplicación directamente desde GitHub Pages:
 
@@ -102,7 +101,6 @@ El proyecto combina diseño frontend, interacción con el usuario, captura de re
 **Tecnologías y herramientas utilizadas:**
 
 `HTML5` `CSS3` `JavaScript` `HubSpot Forms` `Google Tag Manager`
-Demostración
 
 Puedes probar la aplicación directamente desde GitHub Pages:
 
