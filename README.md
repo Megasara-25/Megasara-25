@@ -76,7 +76,7 @@ Demostración
 
 Puedes probar la aplicación directamente desde GitHub Pages:
 
-Abrir MotoPartes Pro
+[![Ver proyecto](https://img.shields.io/badge/Ver%20proyecto-MotoPartes%20Pro-2ea44f?style=for-the-badge&logo=github)](https://megasara-25.github.io/Ecommerce/)
 
 [Ver repositorio](https://github.com/Megasara-25/Ecommerce)
 
@@ -102,6 +102,11 @@ El proyecto combina diseño frontend, interacción con el usuario, captura de re
 **Tecnologías y herramientas utilizadas:**
 
 `HTML5` `CSS3` `JavaScript` `HubSpot Forms` `Google Tag Manager`
+Demostración
+
+Puedes probar la aplicación directamente desde GitHub Pages:
+
+[![Ver proyecto](https://img.shields.io/badge/Ver%20proyecto-EcoCycle-2ea44f?style=for-the-badge&logo=github)](https://megasara-25.github.io/Landig-Ecocycle/)
 
 [Ver repositorio](https://github.com/Megasara-25/Landig-Ecocycle)
 
