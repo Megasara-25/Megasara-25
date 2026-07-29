@@ -118,37 +118,6 @@ Periodo: 2025-2
 
 Experiencia académica internacional enfocada en el fortalecimiento de competencias técnicas, académicas e interculturales.
 
-## Experiencia
-
-### Asistente administrativa
-
-**Los Encargos de Isa | 2023 - 2025**
-
-* Atención y seguimiento de solicitudes de clientes.
-* Organización de información administrativa.
-* Apoyo en actividades operativas.
-* Manejo de herramientas digitales.
-* Resolución de requerimientos cotidianos.
-
-### Docente de Matemáticas
-
-**Instituto Félix Restrepo | 2024**
-
-* Explicación de conceptos matemáticos de forma clara y estructurada.
-* Acompañamiento a estudiantes en la resolución de problemas.
-* Preparación de actividades académicas.
-* Fortalecimiento de habilidades comunicativas y pedagógicas.
-
-### Domiciliaria y cajera
-
-**El Kora**
-
-* Atención directa al cliente.
-* Manejo de caja y medios de pago.
-* Gestión y entrega de pedidos.
-* Resolución de inquietudes.
-* Trabajo bajo presión.
-
 ## Competencias
 
 * Resolución de problemas.
