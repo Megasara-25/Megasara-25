@@ -65,7 +65,7 @@ Actualmente busco oportunidades de práctica o posiciones junior en desarrollo d
 
 ## Proyectos destacados
 
-### EcoCycle - Proyecto de grado
+### EcoCycle - Proyecto de grado en desarrollo 
 
 Aplicación desarrollada como proyecto de grado orientada a incentivar el reciclaje mediante un sistema de ecopuntos, recompensas y beneficios.
 
